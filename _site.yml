@@ -19,8 +19,6 @@ navbar:
       href: teaching.html
     - text: "Join the Lab"
       href: contact.html
-    - icon: fab fa-twitter
-      href: https://twitter.com/URBANxNATURELab
     - icon: fa-envelope
       href: mailto:tgallo@umd.edu
 output: 
