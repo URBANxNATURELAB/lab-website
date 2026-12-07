@@ -15,7 +15,7 @@ d-title, d-byline {
 
 <br>
 
-````{r, fig.align = "center", out.width = "75%"}
+```{r, fig.align = "center", out.width = "75%"}
 knitr::include_graphics("images/projects/deer.JPG")
 ```
 
@@ -31,13 +31,13 @@ Our first objective is to identify where and when humans and deer come in close 
 
 We will capture deer using drop nets (Fig. 1) in D.C. and Montgomery County. You may come across a net set up similar to the photo below. If you do, please do not approach or touch the net.
 
-````{r, fig.align = "center", out.width = "75%", fig.cap="Example of a drop net that will be used to capture deer in the Washington, D.C. region"}
+```{r, fig.align = "center", out.width = "75%", fig.cap="Example of a drop net that will be used to capture deer in the Washington, D.C. region"}
 knitr::include_graphics("images/projects/netSet.jpeg")
 ```
 
 Once captured, trained professionals will anesthetize each deer, take nasal and oral swabs, and place a GPS collar on the deer (Fig. 2). Each deer will be continuously monitored during the work up. Once a collar has been placed on the deer, the anesthesia will be reversed and deer will be released. Deer will be monitored until they saunter off into the woods and are back to normal. Each collared deer will be tracked for the next 2 years.
 
-````{r, fig.align = "center", out.width = "75%", fig.cap="Biologist placing GPS collars on white-tailed deer"}
+```{r, fig.align = "center", out.width = "75%", fig.cap="Biologist placing GPS collars on white-tailed deer"}
 knitr::include_graphics("images/projects/deerwork.jpg")
 ```
 
@@ -45,7 +45,7 @@ We also want to identify different groups of urban residents that come in close 
 
 Finally, all of this information will be used to develop and implement an agent-based modeling framework (Fig. 3) that allows us to predict 1) when and where humans and deer may come in close contact, 2) the context of such interactions, and 3) the risk of disease transmission.
 
-````{r, fig.align = "center", out.width = "75%", fig.cap="A conceptual overview of the proposed agent-based modeling framework"}
+```{r, fig.align = "center", out.width = "75%", fig.cap="A conceptual overview of the proposed agent-based modeling framework"}
 knitr::include_graphics("images/projects/Figure_3.jpeg")
 ```
 
@@ -53,6 +53,6 @@ The potential for zoonotic spillover is highest for humans who come into frequen
 
 As the project progresses we will update this page and include some interactive maps of deer moving through the city. In the meantime, feel free to shoot us an email if you have any other questions.
 
-````{r, fig.align = "center", out.width = "100%"}
+```{r, fig.align = "center", out.width = "100%"}
 knitr::include_graphics("images/projects/group_logos.png")
 ```
