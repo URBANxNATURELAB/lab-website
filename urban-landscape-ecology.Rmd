@@ -15,7 +15,7 @@ d-title, d-byline {
 
 <br>
 
-````{r, fig.align = "center", out.width = "60%"}
+```{r, fig.align = "center", out.width = "60%"}
 knitr::include_graphics("images/projects/landscape-ecology.jpeg")
 ```
 
